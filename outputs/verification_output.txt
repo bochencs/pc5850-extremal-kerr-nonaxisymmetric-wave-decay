@@ -1,0 +1,23 @@
+Lean (version 4.35.0, release-platform, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'Kerr.strong_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.rotated_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.strict_rotated_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.flux_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.flux_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.opposite_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.reflected_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.derivative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kerr.barrier_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ok  radial frequency and conjugation
+ok  regular time gradient near the horizon after multiplication by the radial factor
+ok  single barrier slope, after clearing denominators
+ok  angular square and lower bound for m at least w at nonnegative frequency
+ok  imaginary part on the shifted radial line
+ok  large complex frequency bulk identity
+ok  cancellation in the outgoing Volterra equation
+ok  transfer determinant and derivative entry
+ok  reflected Wronskian identity
+ok  elimination of the first component in the barrier bound
+ok  opposite derivatives at the common midpoint
+ok  nonnegative remainder in the three-factor transfer bound
+All exact polynomial checks passed. The analytic proof is separate.
